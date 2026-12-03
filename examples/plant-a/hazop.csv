@@ -1,0 +1,5 @@
+node,guide_word,cause,consequence,safeguard
+P-101,NO FLOW,pump stopped,no feed,standby pump
+V-101,NO FLOW,valve closed,loss of flow,position feedback
+TT-101,HIGH TEMP,sensor drift,overheating,duplicate sensor
+FIC-101,LOW OUTPUT,controller failure,valve stays closed,manual bypass

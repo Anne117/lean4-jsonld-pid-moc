@@ -1,0 +1,9 @@
+name = "moc"
+version = "0.1.0"
+defaultTargets = ["MocData"]
+
+[[lean_lib]]
+name = "MocInvariants"
+
+[[lean_lib]]
+name = "MocData"
