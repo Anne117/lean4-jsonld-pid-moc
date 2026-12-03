@@ -71,6 +71,10 @@ output, missing-review detection, and Lean code generation.
 - Structural certificate only, no risk ranking.
 - `decide` needs `set_option maxRecDepth` on larger plants (emitted by the generator).
 
+## Кратко по-русски
+
+Сравнивает две версии схемы, показывает добавленные, удалённые и изменённые узлы с затронутыми строками HAZOP и требует пункт пересмотра на каждое изменение.
+
 ## License
 
 MIT © 2026 Anne (Anne117)
